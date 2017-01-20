@@ -28,7 +28,7 @@ my_var -> %OUT
 The KineticVM assembler will create a register for the identifier `my_var`. When running the program, the VM will store `5` in this register, and then print the register's contents to the screen. User-defined registers can also hold pointers to objects in memory; such objects are allocated and modified using system registers.
 
 ### System Registers
-System registers (such as `%OUT`) can be used as the source or destination of a move instruction. All operations (including simple ones like addition) are accomplished by reading and writing these system registers. Their names are prefixed with a `%` to distinguish them from ordinary user-defined registers.
+System registers (such as `%OUT`) can be used as the source or destination of a move instruction. All operations (including simple ones like addition) are accomplished by reading and writing these system registers. Their names are prefixed with a `%` to distinguish them from ordinary user-defined registers. Full documentation is available on a [[separate page|System Registers]].
 
 ### Label Addresses
 The address corresponding to an instruction label can be used as the source of a move instruction. Consider the following code:
